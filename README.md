@@ -1,4 +1,4 @@
-# ADHdeer 🦌
+# ADHdeer Legacy 🦌
 
 A gentle day planner for ADHD brains — now packaged as an **Android app** (and still a fully offline installable web app).
 
@@ -15,14 +15,14 @@ A gentle day planner for ADHD brains — now packaged as an **Android app** (and
 | `index.html` | The editable source of the whole app (single file) |
 | `www/` | The built web bundle the Android app actually serves |
 | `android/` | Capacitor Android project |
-| `capacitor.config.json` | App id `com.adhdeer.app`, app name `ADHdeer` |
+| `capacitor.config.json` | App id `com.adhdeer.app`, app name `ADHdeer Legacy` |
 | `apk/ADHdeer-debug-v1.0.apk` | Prebuilt installable APK |
 
 ## Install on your phone
 
 1. Transfer `apk/ADHdeer-debug-v1.0.apk` to your Android phone (or download it from the repo / a CI run).
 2. Tap the file and allow "install from unknown sources" for your file manager when asked.
-3. Open ADHdeer from your home screen — it works fully offline.
+3. Open ADHdeer Legacy from your home screen — it works fully offline.
 
 This is a *debug-signed* build: perfect for personal use and sideloading, but not for the Play Store.
 

@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>ADHdeer</title>
+<title>ADHdeer Legacy</title>
 <link rel="manifest" href="manifest.json"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="ADHdeer">
+<meta name="apple-mobile-web-app-title" content="ADHdeer Legacy">
 <link rel="icon" href="icons/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 
@@ -626,7 +626,7 @@ details.help ul{margin:8px 0 0;padding-left:22px;display:flex;flex-direction:col
         <label for="habitTimeMode">Best time of day</label>
         <div class="row">
           <select id="habitTimeMode">
-            <option value="auto" selected>Any time — ADHdeer will find a gap</option>
+            <option value="auto" selected>Any time — ADHdeer Legacy will find a gap</option>
             <option value="fixed">A set time</option>
           </select>
           <input type="time" id="habitTime" style="display:none">
@@ -2876,7 +2876,7 @@ details.help ul{margin:8px 0 0;padding-left:22px;display:flex;flex-direction:col
       return;
     }
     const ok = await notifRequestPermission();
-    if (!ok) { toast("The phone didn't allow notifications \u2014 allow them for ADHdeer in your settings, then try again.", true); return; }
+    if (!ok) { toast("The phone didn't allow notifications \u2014 allow them for ADHdeer Legacy in your settings, then try again.", true); return; }
     localStorage.setItem("plannerNotif", "on");
     localStorage.setItem("plannerDailySummary", "on");
     localStorage.removeItem("plannerLastSummary");
@@ -3095,7 +3095,7 @@ details.help ul{margin:8px 0 0;padding-left:22px;display:flex;flex-direction:col
     const today = dateKey(new Date());
     if (localStorage.getItem("plannerLastSummary") === today) return;
     localStorage.setItem("plannerLastSummary", today);
-    showSummaryNotification("ADHdeer — today", buildDailySummary());
+    showSummaryNotification("ADHdeer Legacy — today", buildDailySummary());
   }
   $("notifyBtn") && ($("notifyBtn").onclick = async () => {
     if (!("Notification" in window)) { toast("This browser can't show notifications.", true); return; }
